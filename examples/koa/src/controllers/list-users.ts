@@ -2,7 +2,7 @@ import {
 	type Controller,
 	type ResponseFactory,
 	response,
-} from "http-controller-abstractions";
+} from "controller-abstractions";
 import * as v from "valibot";
 import type { AuthContext, ServiceBindings } from "~/bindings";
 

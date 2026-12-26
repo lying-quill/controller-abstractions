@@ -1,4 +1,4 @@
-import type { Composed, Response } from "http-controller-abstractions";
+import type { Composed, Response } from "controller-abstractions";
 import type Koa from "koa";
 
 export function fromComposed<T, U extends Response>(

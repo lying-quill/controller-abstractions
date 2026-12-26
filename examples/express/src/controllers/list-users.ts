@@ -1,4 +1,4 @@
-import { bindResponse, type Controller } from "http-controller-abstractions";
+import { bindResponse, type Controller } from "controller-abstractions";
 import * as v from "valibot";
 import type { AuthContext, ServiceBindings } from "~/bindings";
 

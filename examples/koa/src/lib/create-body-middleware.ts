@@ -3,7 +3,7 @@ import {
 	createTransformRecord,
 	type Middleware,
 	MiddlewareError,
-} from "http-controller-abstractions";
+} from "controller-abstractions";
 import type Koa from "koa";
 
 export class ValidationError extends MiddlewareError {

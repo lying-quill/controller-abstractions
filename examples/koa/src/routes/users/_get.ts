@@ -4,7 +4,7 @@ import {
 	MiddlewareError,
 	Response,
 	response,
-} from "http-controller-abstractions";
+} from "controller-abstractions";
 import type Koa from "koa";
 import type { ServiceBindings } from "~/bindings";
 import listUsers, {
@@ -32,6 +32,8 @@ router.get(
 			.with(jwtMiddleware)
 			.with(createBodyMiddleware(listUsersInputSchema))
 			.with(listUsers)
+			// this additional header could be implemented in the "fromComposed"
+			// handler, or here as a middleware:
 			.with((input, ctx, _bindings) => {
 				const timeDiffTuples = ctx.timing
 					.slice(0, -1)

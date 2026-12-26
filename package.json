@@ -1,6 +1,6 @@
 {
-	"name": "http-controller-abstractions",
-	"version": "1.2.0",
+	"name": "controller-abstractions",
+	"version": "1.2.1",
 	"description": "An abstraction library for writing testable, clutter-free, framework-agnostic controllers with strong type-safety",
 	"type": "module",
 	"files": [

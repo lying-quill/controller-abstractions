@@ -2,7 +2,7 @@ import {
 	createTransformRecord,
 	type Middleware,
 	MiddlewareError,
-} from "http-controller-abstractions";
+} from "controller-abstractions";
 import type Koa from "koa";
 import type { AuthContext, DummyContext, ServiceBindings } from "~/bindings";
 

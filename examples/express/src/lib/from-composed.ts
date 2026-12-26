@@ -1,5 +1,5 @@
+import type { Composed, Response } from "controller-abstractions";
 import type * as Express from "express";
-import type { Composed, Response } from "http-controller-abstractions";
 
 export function fromComposed<T, U extends Response>(
 	composed: Composed<Express.Request, U, T>,

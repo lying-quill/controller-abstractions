@@ -1,6 +1,6 @@
+import { Compose, Response } from "controller-abstractions";
 import type * as Express from "express";
 import express from "express";
-import { Compose, Response } from "http-controller-abstractions";
 import type { ServiceBindings } from "~/bindings";
 import listUsers, {
 	inputSchema as listUsersInputSchema,

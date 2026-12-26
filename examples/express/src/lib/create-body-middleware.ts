@@ -1,9 +1,9 @@
 import type { StandardSchemaV1 } from "@standard-schema/spec";
-import type * as Express from "express";
 import {
 	createTransformRecord,
 	type Middleware,
-} from "http-controller-abstractions";
+} from "controller-abstractions";
+import type * as Express from "express";
 
 export class ValidationError extends Error {
 	public readonly name: string = "ValidationError";

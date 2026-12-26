@@ -8,12 +8,15 @@
 		"koa": "^3.2.1",
 		"koa-body": "^8.0.0",
 		"valibot": "^1.4.2",
-		"http-controller-abstractions": "file:../../src"
+		"controller-abstractions": "file:../../src"
 	},
 	"devDependencies": {
 		"@standard-schema/spec": "^1.1.0",
 		"@types/koa": "^3.0.3",
 		"typescript": "^7.0.2",
 		"tsx": "^4.23.0"
+	},
+	"allowScripts": {
+		"esbuild@0.28.1": true
 	}
 }
