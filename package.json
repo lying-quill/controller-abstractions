@@ -3,6 +3,9 @@
 	"version": "1.2.2",
 	"license": "MIT",
 	"description": "An abstraction library for writing testable, clutter-free, framework-agnostic controllers with strong type-safety",
+	"repository": {
+		"url": "https://github.com/lying-quill/controller-abstractions"
+	},
 	"type": "module",
 	"files": [
 		"dist"
